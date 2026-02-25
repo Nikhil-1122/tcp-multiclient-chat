@@ -43,5 +43,22 @@ This project demonstrates networking fundamentals, concurrency handling, and rel
 ## Run Locally
 
 ### Start Server
-```bash
 python server.py
+### Start Client (open multiple terminals)
+python client.py
+
+Enter server IP:
+127.0.0.1
+
+---
+
+## Learning Outcome
+This project demonstrates how real-time communication software works internally, including connection establishment, concurrency management, and reliable transmission — concepts commonly used in networking and telecom systems.
+
+---
+
+## Future Improvements
+- Username support
+- Private messaging
+- GUI interface
+- Encryption (secure communication)
